@@ -1,7 +1,6 @@
 [build]
 builder = "DOCKERFILE"
 dockerfilePath = "Dockerfile"
-dockerfileContext = "service"
 
 [deploy]
 healthcheckPath = "/health"
